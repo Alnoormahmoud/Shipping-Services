@@ -1,0 +1,8 @@
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\bin\Debug\Ordere Event Example.exe.config
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\bin\Debug\Ordere Event Example.exe
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\bin\Debug\Ordere Event Example.pdb
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\obj\Debug\Ordere Event Example.csproj.AssemblyReference.cache
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\obj\Debug\Ordere Event Example.csproj.CoreCompileInputs.cache
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\obj\Debug\Ordere Event Example.exe
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\obj\Debug\Ordere Event Example.pdb
+C:\Users\alnoo\OneDrive\Documents\Desktop\Course20\Ordere Event Example\Ordere Event Example\obj\Debug\Ordere Event Example.exe.config
